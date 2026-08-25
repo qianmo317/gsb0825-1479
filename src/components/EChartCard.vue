@@ -39,8 +39,8 @@ const option = reactive<any>({
 watchEffect(() => {
   const names = (props.items ?? []).map(i => i.name);
   const values = (props.items ?? []).map(i => i.value);
-  option.xAxis.data = names;
-  option.series[0].data = values;
+  option.xAxis.data = values;
+  option.series[0].data = names;
 });
 </script>
 
